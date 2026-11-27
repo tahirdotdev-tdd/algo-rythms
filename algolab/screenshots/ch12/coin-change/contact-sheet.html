@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Sheet: coin-change (Chapter 12)</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0f1012; color: #f0efed; padding: 24px; margin: 0; }
+    h1 { font-size: 22px; margin-bottom: 6px; }
+    .subtitle { color: #8c8f9e; font-size: 14px; margin-bottom: 24px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 20px; }
+    .card { background: #16181b; border: 1px solid #2a2d34; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
+    .card-header { padding: 12px 16px; border-bottom: 1px solid #2a2d34; display: flex; justify-content: space-between; align-items: center; }
+    .step-num { font-weight: 700; color: #ef6f55; font-size: 13px; }
+    .step-title { font-size: 13px; font-weight: 600; color: #e4e6ed; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 240px; }
+    .badge-pass { background: #123824; color: #4ade80; font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 6px; }
+    .badge-fail { background: #4a151b; color: #f87171; font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 6px; }
+    .card-image { width: 100%; aspect-ratio: 16 / 10; object-fit: contain; background: #000; border-bottom: 1px solid #2a2d34; }
+    .card-meta { padding: 10px 16px; font-size: 12px; color: #8c8f9e; display: flex; justify-content: space-between; }
+    .defects { padding: 8px 16px 12px; font-size: 12px; color: #f87171; border-top: 1px dashed #3a2024; }
+  </style>
+</head>
+<body>
+  <h1>coin-change</h1>
+  <div class="subtitle">Chapter 12 • Rendered DOM & SVG Real Browser Verification</div>
+  <div class="grid">
+    
+      <div class="card">
+        <div class="card-header">
+          <span class="step-num">STEP 1</span>
+          <span class="step-title" title="Goal & Sample Input: Target 11 with Coins [1, 2, 5]">Goal & Sample Input: Target 11 with Coins [1, 2, 5]</span>
+          <span class="badge-pass">PASS</span>
+        </div>
+        <img class="card-image" src="step-0-dark-1280.png" alt="Step 1" />
+        <div class="card-meta">
+          <span>Objects: 13 • Connectors: 0 • Labels: 13</span>
+          <span>1280px • Dark</span>
+        </div>
+        
+      </div>
+    
+
+      <div class="card">
+        <div class="card-header">
+          <span class="step-num">STEP 2</span>
+          <span class="step-title" title="Goal & Sample Input: Target 11 with Coins [1, 2, 5]">Goal & Sample Input: Target 11 with Coins [1, 2, 5]</span>
+          <span class="badge-pass">PASS</span>
+        </div>
+        <img class="card-image" src="step-1-dark-1280.png" alt="Step 2" />
+        <div class="card-meta">
+          <span>Objects: 13 • Connectors: 0 • Labels: 13</span>
+          <span>1280px • Dark</span>
+        </div>
+        
+      </div>
+    
+
+      <div class="card">
+        <div class="card-header">
+          <span class="step-num">STEP 3</span>
+          <span class="step-title" title="Compute Amounts 1, 2, 3">Compute Amounts 1, 2, 3</span>
+          <span class="badge-pass">PASS</span>
+        </div>
+        <img class="card-image" src="step-2-dark-1280.png" alt="Step 3" />
+        <div class="card-meta">
+          <span>Objects: 13 • Connectors: 0 • Labels: 13</span>
+          <span>1280px • Dark</span>
+        </div>
+        
+      </div>
+    
+
+      <div class="card">
+        <div class="card-header">
+          <span class="step-num">STEP 4</span>
+          <span class="step-title" title="Compute Amounts 4 and 5">Compute Amounts 4 and 5</span>
+          <span class="badge-pass">PASS</span>
+        </div>
+        <img class="card-image" src="step-3-dark-1280.png" alt="Step 4" />
+        <div class="card-meta">
+          <span>Objects: 13 • Connectors: 0 • Labels: 13</span>
+          <span>1280px • Dark</span>
+        </div>
+        
+      </div>
+    
+
+      <div class="card">
+        <div class="card-header">
+          <span class="step-num">STEP 5</span>
+          <span class="step-title" title="Compute Amounts 6, 7, 8">Compute Amounts 6, 7, 8</span>
+          <span class="badge-pass">PASS</span>
+        </div>
+        <img class="card-image" src="step-4-dark-1280.png" alt="Step 5" />
+        <div class="card-meta">
+          <span>Objects: 13 • Connectors: 0 • Labels: 13</span>
+          <span>1280px • Dark</span>
+        </div>
+        
+      </div>
+    
+
+      <div class="card">
+        <div class="card-header">
+          <span class="step-num">STEP 6</span>
+          <span class="step-title" title="Compute Amounts 9, 10, 11">Compute Amounts 9, 10, 11</span>
+          <span class="badge-pass">PASS</span>
+        </div>
+        <img class="card-image" src="step-5-dark-1280.png" alt="Step 6" />
+        <div class="card-meta">
+          <span>Objects: 13 • Connectors: 0 • Labels: 13</span>
+          <span>1280px • Dark</span>
+        </div>
+        
+      </div>
+    
+
+      <div class="card">
+        <div class="card-header">
+          <span class="step-num">STEP 7</span>
+          <span class="step-title" title="Optimal Coins: 3 Coins (5 + 5 + 1)">Optimal Coins: 3 Coins (5 + 5 + 1)</span>
+          <span class="badge-pass">PASS</span>
+        </div>
+        <img class="card-image" src="step-6-dark-1280.png" alt="Step 7" />
+        <div class="card-meta">
+          <span>Objects: 4 • Connectors: 0 • Labels: 6</span>
+          <span>1280px • Dark</span>
+        </div>
+        
+      </div>
+    
+  </div>
+</body>
+</html>

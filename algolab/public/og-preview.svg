@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <pattern id="og-hatch" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#d4c5a9" />
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#ef6f55" stroke-width="3" stroke-opacity="0.6" />
+    </pattern>
+    <radialGradient id="og-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ef6f55" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#0d0e10" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#0d0e10" />
+  <rect width="1200" height="630" fill="url(#og-glow)" />
+
+  <!-- Subtle grid floor -->
+  <g stroke="rgba(255,255,255,0.04)" stroke-width="1" fill="none">
+    <path d="M 600 350 L 800 450 L 600 550 L 400 450 Z" />
+    <path d="M 800 450 L 1000 550 L 800 650 L 600 550 Z" />
+    <path d="M 400 450 L 600 550 L 400 650 L 200 550 Z" />
+  </g>
+
+  <!-- Giant 3D Isometric Platform -->
+  <g transform="translate(750, 220)">
+    <!-- Base slab -->
+    <polygon points="150,140 300,215 150,290 0,215" fill="#2a2c31" stroke="#3a3d44" stroke-width="2" />
+    <polygon points="0,215 150,290 150,320 0,245" fill="#1e2024" />
+    <polygon points="150,290 300,215 300,245 150,320" fill="#181a1d" />
+
+    <!-- Isometric Block -->
+    <polygon points="150,40 240,85 150,130 60,85" fill="#f0ece4" stroke="#ef6f55" stroke-width="2" />
+    <polygon points="60,85 150,130 150,210 60,165" fill="url(#og-hatch)" stroke="#ef6f55" stroke-width="2" />
+    <polygon points="150,130 240,85 240,165 150,210" fill="#bfaf96" stroke="#ef6f55" stroke-width="2" />
+
+    <!-- Pill callout label -->
+    <rect x="220" y="30" width="130" height="36" rx="18" fill="#1e2024" stroke="rgba(255,255,255,0.2)" stroke-width="1.5" />
+    <text x="285" y="53" fill="#f0efed" font-family="system-ui, sans-serif" font-size="14" font-weight="700" text-anchor="middle">16 steps</text>
+    <line x1="220" y1="48" x2="180" y2="70" stroke="#ef6f55" stroke-width="1.5" stroke-dasharray="3 3" />
+  </g>
+
+  <!-- Typography Left Side -->
+  <g transform="translate(100, 180)">
+    <!-- Brand Badge -->
+    <rect x="0" y="0" width="110" height="34" rx="17" fill="rgba(239,111,85,0.18)" />
+    <text x="55" y="22" fill="#ef6f55" font-family="system-ui, sans-serif" font-size="13" font-weight="800" text-anchor="middle" letter-spacing="1">ISOALGO</text>
+
+    <!-- Main Heading -->
+    <text x="0" y="90" fill="#f0efed" font-family="system-ui, sans-serif" font-size="52" font-weight="900" letter-spacing="-1">
+      Interactive Algorithms
+    </text>
+    <text x="0" y="150" fill="#ef6f55" font-family="system-ui, sans-serif" font-size="52" font-weight="900" letter-spacing="-1">
+      Through Isometric 3D
+    </text>
+
+    <!-- Description -->
+    <text x="0" y="210" fill="#9ba0aa" font-family="system-ui, sans-serif" font-size="20" font-weight="400">
+      86 step-by-step walkthroughs across 14 comprehensive chapters.
+    </text>
+    <text x="0" y="245" fill="#9ba0aa" font-family="system-ui, sans-serif" font-size="20" font-weight="400">
+      Master memory, pointers, graphs, trees, and dynamic programming.
+    </text>
+
+    <!-- Stat Pills -->
+    <g transform="translate(0, 290)">
+      <rect x="0" y="0" width="140" height="40" rx="8" fill="#161719" stroke="#2a2c31" />
+      <text x="70" y="25" fill="#f0efed" font-family="system-ui, sans-serif" font-size="14" font-weight="700" text-anchor="middle">86 Lessons</text>
+
+      <rect x="155" y="0" width="150" height="40" rx="8" fill="#161719" stroke="#2a2c31" />
+      <text x="230" y="25" fill="#f0efed" font-family="system-ui, sans-serif" font-size="14" font-weight="700" text-anchor="middle">14 Chapters</text>
+
+      <rect x="320" y="0" width="160" height="40" rx="8" fill="#161719" stroke="#2a2c31" />
+      <text x="400" y="25" fill="#ef6f55" font-family="system-ui, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Zero Dep SVG</text>
+    </g>
+  </g>
+</svg>
