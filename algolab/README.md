@@ -1,8 +1,8 @@
-# Algo Lab 🚀
+# Algorythms 🚀
 
 > **Production-quality, mobile-first, fully responsive interactive learning platform for Data Structures and Algorithms with animated isometric diagrams.**
 
-Algo Lab is an educational masterclass platform built with **React 19, TypeScript, Vite, React Router, Tailwind CSS**, and a custom **zero-dependency isometric SVG projection engine**. It teaches 86 algorithms across 14 chapters through step-by-step interactive walkthroughs.
+Algorythms is an educational masterclass platform built with **React 19, TypeScript, Vite, React Router, Tailwind CSS**, and a custom **zero-dependency isometric SVG projection engine**. It teaches 86 algorithms across 14 chapters through step-by-step interactive walkthroughs.
 
 ---
 

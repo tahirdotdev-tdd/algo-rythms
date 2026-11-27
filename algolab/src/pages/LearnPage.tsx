@@ -48,10 +48,10 @@ export const LearnPage: React.FC = () => {
         setLoading(false);
 
         // Update document title and description
-        document.title = `${mod.default.title} — IsoAlgo`;
+        document.title = `${mod.default.title} — Algorythms`;
         const metaDesc = document.querySelector('meta[name="description"]');
         if (metaDesc) {
-          metaDesc.setAttribute('content', `Learn ${mod.default.title} with step-by-step interactive isometric diagrams in IsoAlgo.`);
+          metaDesc.setAttribute('content', `Learn ${mod.default.title} with step-by-step interactive isometric diagrams in Algorythms.`);
         }
       })
       .catch((err) => {

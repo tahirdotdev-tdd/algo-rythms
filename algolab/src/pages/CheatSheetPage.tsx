@@ -43,7 +43,7 @@ export const CheatSheetPage: React.FC = () => {
           Big-O Complexity Cheat Sheet
         </h1>
         <p style={{ color: 'var(--text-muted)', margin: '8px 0 0', fontSize: 15 }}>
-          Time and space complexity bounds for all core data structures and sorting algorithms taught in IsoAlgo.
+          Time and space complexity bounds for all core data structures and sorting algorithms taught in Algorythms.
         </p>
       </div>
 

@@ -42,8 +42,8 @@
   <!-- Typography Left Side -->
   <g transform="translate(100, 180)">
     <!-- Brand Badge -->
-    <rect x="0" y="0" width="110" height="34" rx="17" fill="rgba(239,111,85,0.18)" />
-    <text x="55" y="22" fill="#ef6f55" font-family="system-ui, sans-serif" font-size="13" font-weight="800" text-anchor="middle" letter-spacing="1">ISOALGO</text>
+    <rect x="0" y="0" width="132" height="34" rx="17" fill="rgba(239,111,85,0.18)" />
+    <text x="66" y="22" fill="#ef6f55" font-family="system-ui, sans-serif" font-size="13" font-weight="800" text-anchor="middle" letter-spacing="1">ALGORYTHMS</text>
 
     <!-- Main Heading -->
     <text x="0" y="90" fill="#f0efed" font-family="system-ui, sans-serif" font-size="52" font-weight="900" letter-spacing="-1">

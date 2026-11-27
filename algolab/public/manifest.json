@@ -1,6 +1,6 @@
 {
-  "name": "IsoAlgo — Data Structures & Algorithms",
-  "short_name": "IsoAlgo",
+  "name": "Algorythms — Data Structures & Algorithms",
+  "short_name": "Algorythms",
   "description": "86 interactive visual lessons for mastering data structures and algorithms with animated isometric diagrams",
   "start_url": "/",
   "display": "standalone",
